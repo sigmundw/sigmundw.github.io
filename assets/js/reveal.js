@@ -10,6 +10,8 @@
     ['.education-item', 120],
     ['.research-opening > *', 110],
     ['.chapter-head > *', 90],
+    ['.observed-block > h3, .observed-figure > *', 110],
+    ['.motivation-bridge', 0],
     ['.ratio-definition', 0],
     ['.ratio-questions > li', 130],
     ['.data-story__map', 0],

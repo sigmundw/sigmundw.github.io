@@ -283,7 +283,7 @@
 
       span { overflow-wrap: break-word; }
 
-      &.author__desktop { padding: 0.5rem 0.2rem; }
+      &.author__desktop { padding: 0.5rem 0; }
     }
   }
 
@@ -315,7 +315,7 @@
     align-items: center;
     gap: 0.7rem;
     margin: 0;
-    padding: 0.5rem 0.2rem;
+    padding: 0.5rem 0;
     color: inherit;
     font-size: $type-size-5;
     text-decoration: none;

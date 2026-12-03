@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <nav class="research-chapters" aria-label="Research chapters">
-  <a href="#overview">Overview</a><a href="#question">The question</a><a href="#data">The data</a><a href="#attribution">Attribution</a><a href="#context">Earlier work</a>
+  <a href="#overview">Overview</a><a href="#motivation">Motivation</a><a href="#question">The question</a><a href="#data">The data</a><a href="#attribution">Attribution</a><a href="#context">Earlier work</a>
 </nav>
 
 <section class="research-opening" id="overview">
@@ -22,9 +22,39 @@ redirect_from:
   </figure>
 </section>
 
+<section class="motivation-story story-chapter" id="motivation">
+  <header class="chapter-head">
+    <p class="story-eyebrow">01 / Motivation</p>
+    <h2>A warmer, wetter Alaska.</h2>
+  </header>
+
+  <div class="observed-block">
+    <h3>Alaska is warming faster than the global average.</h3>
+    <figure class="observed-figure observed-figure--warming">
+      <img src="{{ '/images/research/warming-trend.png' | relative_url }}" width="1600" height="954" loading="lazy" alt="Alaska and global annual temperature anomalies relative to 1991–2020, 1979–2025, with linear trends: Alaska +0.33 and global +0.20 °C per decade">
+      <img src="{{ '/images/research/warming-map.png' | relative_url }}" width="897" height="1000" loading="lazy" alt="Map of Alaska showing the local warming trend divided by the global-mean trend, 1979–2025: about 4 times on the Arctic coast (Utqiaġvik 4.3), 2.3 times at Nome and Anchorage, 1.4 times at Fairbanks">
+      <figcaption><strong>a</strong>, NOAA NCEI annual temperature anomaly, 1979–2025 (Alaska: nClimDiv; globe: NOAAGlobalTemp). <strong>b</strong>, ERA5 2 m temperature trend ÷ global-mean trend, 1979–2025.</figcaption>
+    </figure>
+  </div>
+
+  <div class="observed-block">
+    <h3>Both precipitation and runoff have been increasing.</h3>
+    <figure class="observed-figure observed-figure--trends">
+      <div>
+        <img src="{{ '/images/research/observed-precipitation.png' | relative_url }}" width="1800" height="533" loading="lazy" alt="Alaska statewide annual precipitation anomaly relative to 1991–2020, 1957–2025, with an OLS trend of +1.7% per decade">
+        <img src="{{ '/images/research/observed-runoff.png' | relative_url }}" width="1800" height="533" loading="lazy" alt="Median annual runoff anomaly of seven gauged rivers relative to 1991–2020, 1963–2025, with an OLS trend of +2.4% per decade">
+      </div>
+      <img src="{{ '/images/research/gauge-map.png' | relative_url }}" width="858" height="900" loading="lazy" alt="Map of Alaska with the seven USGS gauges on the Yukon (Pilot Station and Eagle), Tanana, Kuskokwim, Susitna, Kobuk and Kuparuk rivers">
+      <figcaption>Anomalies vs 1991–2020, with OLS trends. <strong>a</strong>, NOAA NCEI statewide. <strong>b</strong>, median of the gauges in&nbsp;<strong>c</strong>.</figcaption>
+    </figure>
+  </div>
+
+  <p class="motivation-bridge">Does runoff rise because precipitation rises, or because a larger share of precipitation goes to runoff?</p>
+</section>
+
 <section class="ratio-story story-chapter" id="question">
   <header class="chapter-head">
-    <p class="story-eyebrow">01 / The question</p>
+    <p class="story-eyebrow">02 / The question</p>
     <h2>R/P: the share of precipitation<br>that goes to runoff.</h2>
     <p>Climate change is altering runoff dynamics across Alaska, yet prior studies largely attributed runoff changes to individual drivers such as precipitation or temperature, leaving unresolved how these drivers jointly govern the efficiency of precipitation-to-runoff conversion.</p>
   </header>
@@ -42,11 +72,11 @@ redirect_from:
 <section class="data-story story-chapter" id="data">
   <div class="data-story__lead">
     <header class="chapter-head">
-      <p class="story-eyebrow">02 / The data</p>
+      <p class="story-eyebrow">03 / The data</p>
       <h2>High-resolution dataset.</h2>
       <p>A six-member ensemble of 4-km Regional Arctic System Model (RASM) simulations, comprising two pseudo-global-warming and four dynamically downscaled scenarios, analyzed across 13 Alaskan climate regions.</p>
     </header>
-    <img class="data-story__map" src="{{ '/images/alaska-study-region.svg' | relative_url }}" alt="Map of Alaska, the study region" width="520" height="440" loading="lazy">
+    <img class="data-story__map" src="{{ '/images/alaska-outline.svg' | relative_url }}" alt="Map of Alaska, the study region" width="520" height="440" loading="lazy">
   </div>
   <dl class="data-facts">
     <div><dt>4<small> km</small></dt><dd>Spatial resolution of the RASM dataset</dd></div>
@@ -79,7 +109,7 @@ redirect_from:
 
 <section class="attribution-story story-chapter" id="attribution">
   <header class="chapter-head">
-    <p class="story-eyebrow">03 / Climate impact assessment</p>
+    <p class="story-eyebrow">04 / Climate impact assessment</p>
     <h2>From the water balance<br><span>to the causes of change.</span></h2>
     <p>We integrated the water balance equation, Budyko theory, and the Priestley-Taylor equation into a water-energy balance framework that decomposes changes in R/P into contributions from precipitation, potential evapotranspiration (PET), terrestrial water storage, and basin characteristics.</p>
   </header>
@@ -98,7 +128,7 @@ redirect_from:
 
 <section class="prior-work story-chapter" id="context">
   <header class="chapter-head">
-    <p class="story-eyebrow">04 / The foundation</p>
+    <p class="story-eyebrow">05 / The foundation</p>
     <h2>Built on earlier work.</h2>
     <p>Earlier studies by my advisor and collaborators.</p>
   </header>

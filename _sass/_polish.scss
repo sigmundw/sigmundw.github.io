@@ -131,7 +131,7 @@ $rule: #d9dfe2;
   margin: clamp(2.25rem, 4vw, 3.25rem) 0;
   padding: 0;
 
-  figcaption { width: auto; max-width: 16ch; margin: 0; padding-left: 2rem; border-left: 1px solid #d9dfe2; color: #6e6e73; font-family: $sans-serif; font-size: 0.8rem; font-style: normal; line-height: 1.45; text-align: left; }
+  figcaption { width: auto; margin: 0; padding-left: 2rem; white-space: nowrap; border-left: 1px solid #d9dfe2; color: #6e6e73; font-family: $sans-serif; font-size: 0.8rem; font-style: normal; line-height: 1.45; text-align: left; }
 }
 .ratio-definition__eq {
   display: flex;
@@ -265,7 +265,7 @@ $rule: #d9dfe2;
 
 @media (max-width: 767px) {
   .ratio-questions { grid-template-columns: 1fr; }
-  .ratio-definition figcaption { max-width: none; padding-left: 0; border-left: 0; }
+  .ratio-definition figcaption { padding-left: 0; border-left: 0; white-space: normal; }
   .ratio-questions p { max-width: none; }
   .data-story__lead { grid-template-columns: 1fr; }
   .data-story__map { max-width: 340px; justify-self: center; }
@@ -351,3 +351,29 @@ $rule: #d9dfe2;
   .research-next a span, .driver-spectrum > div > span, .prior-work__list strong { transition: none; }
 }
 .scenario-table thead, .scenario-table tr, .scenario-table thead th { background: none !important; }
+
+
+/* 01 — observed context: two findings, each a headline with its figure */
+.observed-block { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.observed-block h3 { max-width: 30ch; margin: 0 0 1.5rem; color: #1d1d1f; font-family: $sans-serif; font-size: clamp(1.2rem, 2vw, 1.55rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.028em; }
+.observed-figure {
+  display: grid;
+  gap: 1rem clamp(1.5rem, 3vw, 3rem);
+  align-items: center;
+  justify-content: stretch;
+  margin: 0;
+
+  img { display: block; width: 100%; height: auto; margin: 0; }
+  > div { display: grid; gap: 0.75rem; }
+  figcaption { grid-column: 1 / -1; width: auto; max-width: none; text-wrap: pretty; margin: 0.5rem 0 0; color: #6e6e73; font-family: $sans-serif; font-size: 0.78rem; font-style: normal; line-height: 1.55; text-align: left; strong { color: #42464b; } }
+}
+.observed-figure--warming { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); }
+.observed-figure--trends { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.motivation-bridge { max-width: 30ch !important; margin: clamp(3rem, 6vw, 4.5rem) 0 0; color: $water-ink !important; font-size: clamp(1.3rem, 2.4vw, 1.9rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.03em; }
+@media (max-width: 767px) {
+  .observed-figure--warming, .observed-figure--trends { grid-template-columns: 1fr; }
+  .observed-figure--warming img:nth-of-type(2), .observed-figure--trends > img { max-width: 360px; justify-self: center; }
+}
+
+/* Text inside an open accordion uses the width it has */
+.story-chapter .story-details p { max-width: 95ch; }
