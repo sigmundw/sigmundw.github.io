@@ -377,3 +377,15 @@ $rule: #d9dfe2;
 
 /* Text inside an open accordion uses the width it has */
 .story-chapter .story-details p { max-width: 95ch; }
+
+/* Desktop sidebar: the name sits centred under the portrait */
+@media screen and (min-width: 925px) {
+  .sidebar .author__content { width: min(100%, 156px); text-align: center; }
+}
+
+/* Wide layout: the site title, the portrait and the name share one centre line */
+@media (min-width: 925px) {
+  .masthead__menu-item--lg a { display: block; min-width: 156px; text-align: center; }
+  .masthead__menu-item--lg a small { text-align: center; }
+  .sidebar .author__name { width: min(100%, 156px); text-align: center; }
+}
