@@ -329,7 +329,7 @@
 }
 
 /* Keep the compact profile readable on narrow screens. */
-@media screen and (max-width: 1023px) {
+@media screen and (max-width: 924px) {
   .sidebar > [itemscope] {
     display: flex;
     flex-wrap: wrap;

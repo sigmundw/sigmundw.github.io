@@ -27,7 +27,7 @@
     {% endif %}
 
     {% if post.collection == 'publications' %}
-      <p class="publication-card__eyebrow">Journal article <span aria-hidden="true">·</span> {{ post.date | date: "%Y" }}</p>
+      <p class="publication-card__eyebrow{% if post.category == 'preprints' %} publication-card__eyebrow--preprint{% endif %}">{% if post.category == 'preprints' %}Preprint{% elsif post.category == 'conferences' %}Conference paper{% elsif post.category == 'books' %}Book{% else %}Journal article{% endif %} <span aria-hidden="true">·</span> {{ post.date | date: "%Y" }}</p>
     {% endif %}
 
     <h2 class="archive__item-title" itemprop="headline">
@@ -45,7 +45,8 @@
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          <p class="publication-card__venue">Published in <i>{{ post.venue }}</i></p>
+          {% if post.authors %}<p class="publication-card__authors">{{ post.authors }}</p>{% endif %}
+          <p class="publication-card__venue">{% if post.category == 'preprints' %}Preprint on{% else %}Published in{% endif %} <i>{{ post.venue }}</i></p>
         {% elsif post.date %}
          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}
@@ -58,7 +59,7 @@
     
     {% if post.collection == 'publications' %}
       <div class="publication-card__actions">
-        {% if post.paperurl %}<a class="btn btn--primary" href="{{ post.paperurl }}">Read paper <span aria-hidden="true">↗</span></a>{% endif %}
+        {% if post.paperurl %}<a class="btn btn--primary" href="{{ post.paperurl }}">{% if post.category == 'preprints' %}Read preprint{% else %}Read paper{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}
         <a class="publication-card__details" href="{{ base_path }}{{ post.url }}" rel="permalink">View details</a>
       </div>
     {% elsif post.citation and post.paperurl and post.slidesurl %}

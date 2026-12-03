@@ -6,18 +6,24 @@ html {
   position: relative;
   min-height: 100%;
   scroll-padding-top: calc(#{$masthead-height} + 1rem);
-  background: $body-color;
+  background: #fff;
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   margin: 0;
-  padding: $masthead-height 0 0;
-  padding-bottom: 9em;
+  padding: 0;
+  padding-bottom: 0;
   color: $text-color;
   font-family: $global-font-family;
   font-size: 1rem;
   line-height: 1.65;
-  background: $body-color;
+  // A quiet, near-white ground with one faint cool fade behind the masthead.
+  background-color: #fff;
+  background-image: linear-gradient(180deg, #f3f6f7 0, #fff 420px);
+  background-repeat: no-repeat;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */

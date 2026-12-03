@@ -10,9 +10,10 @@ redirect_from:
 
 <section class="home-hero">
   <div class="home-hero__content">
+    <a class="home-pill" href="https://doi.org/10.22541/essoar.15013151/v1"><span class="home-pill__tag">New preprint</span><span>Attributing R/P changes across Alaska</span><span aria-hidden="true">↗</span></a>
     <p class="home-kicker">Arctic hydrology · Climate change</p>
     <h1>A changing Arctic.<br><em>A changing water balance.</em></h1>
-    <p class="home-hero__summary">I study how warming changes Alaska’s water balance—and the processes behind those changes.</p>
+    <p class="home-hero__summary">I study how warming changes Alaska’s water balance, and the processes behind those changes.</p>
     <p class="home-hero__actions">
       <a class="btn home-hero__button" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">↗</span></a>
       <a class="home-hero__cv" href="{{ '/cv/' | relative_url }}">View CV <span aria-hidden="true">→</span></a>
@@ -40,6 +41,20 @@ redirect_from:
   </figure>
 </section>
 
+## Latest work
+
+<article class="featured-paper">
+  <div class="featured-paper__body">
+    <p class="featured-paper__eyebrow"><span>Preprint</span> ESS Open Archive · December 2026</p>
+    <h3><a href="https://doi.org/10.22541/essoar.15013151/v1">A Water-Energy Balance Attribution Framework for Runoff-to-Precipitation Ratio Changes across Alaska under Climate Change</a></h3>
+    <p class="featured-paper__authors"><strong>Junhao Wang</strong>, Andrew Newman, Keith Musselman, Dylan Blaskey, Yifan Cheng</p>
+    <p class="featured-paper__actions">
+      <a class="btn featured-paper__button" href="https://doi.org/10.22541/essoar.15013151/v1">Read the preprint <span aria-hidden="true">↗</span></a>
+      <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+    </p>
+  </div>
+</article>
+
 ## Education
 
 <div class="education-list">
@@ -50,7 +65,7 @@ redirect_from:
     </header>
     <div class="education-item__degrees">
       <p><strong>Ph.D. in Geological Sciences</strong><span>Aug. 2026–Present</span></p>
-      <p><strong>M.S. in Geological Sciences</strong><span>Aug. 2025–Dec. 2026 (expected)</span></p>
+      <p><strong>M.S. in Geological Sciences</strong><span>Aug. 2025–Dec. 2026</span></p>
       <small>GPA: 4.0/4.0</small>
     </div>
   </article>
@@ -62,6 +77,7 @@ redirect_from:
     <div class="education-item__degrees">
       <p><strong>B.S. in Physical Geography and Resource Environment</strong><span>Sep. 2021–Jun. 2025</span></p>
       <small>GPA: 87/100</small>
+      <small><a href="{{ '/research/undergraduate/' | relative_url }}">Undergraduate research projects →</a></small>
     </div>
   </article>
 </div>

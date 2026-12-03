@@ -158,8 +158,9 @@ $profile-line: #cfd9de;
 
 #main.profile-home,
 #main.profile-site {
+  width: 100%;
   max-width: 1440px;
-  margin-top: clamp(1.5rem, 4vw, 3.5rem);
+  margin-top: 0.75rem;
 
   .page__content { max-width: none; }
   @include breakpoint($large) {
@@ -169,18 +170,18 @@ $profile-line: #cfd9de;
 
 .profile-home > .page {
   width: 100%;
-  max-width: 960px;
-  justify-self: center;
+  min-width: 0;
+  justify-self: stretch;
 }
 
 .home-hero {
   display: block;
-  max-width: 960px;
+  max-width: none;
   margin-inline: auto;
-  padding: 0.75rem 0 0;
+  padding: 5.7rem 0 0;
   text-align: center;
 
-  .home-kicker { color: #6e6e73; font-size: 0.72rem !important; letter-spacing: 0.02em; text-transform: none; }
+  .home-kicker { color: #32666e; font-size: 0.72rem !important; letter-spacing: 0.06em; text-transform: none; }
   h1 {
     margin: 1rem auto 1.5rem;
     max-width: 24ch;
@@ -190,9 +191,9 @@ $profile-line: #cfd9de;
     line-height: 1.06;
     letter-spacing: -0.055em;
 
-    em { color: #2876a5; font-style: normal; }
+    em { color: #187b83; font-style: normal; }
   }
-  .home-hero__summary { max-width: 40ch; margin: 0 auto; color: #6e6e73; font-size: 1.1rem; line-height: 1.5; }
+  .home-hero__summary { max-width: 40ch; margin: 0 auto; color: #4c656f; font-size: 1.1rem; line-height: 1.5; }
 }
 
 .home-hero__actions {
@@ -206,20 +207,20 @@ $profile-line: #cfd9de;
 .home-hero__button {
   padding: 0.8em 1.35em;
   color: #fff !important;
-  background: #0071e3;
+  background: #176873;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 500;
-  &:hover { background: #0077ed; }
+  &:hover { background: #104d58; }
 }
-.home-hero__cv { color: #0066cc; font-size: 0.9rem; text-decoration: none; }
+.home-hero__cv { color: #176873; font-size: 0.9rem; text-decoration: none; }
 
 .home-map {
   display: block;
   margin: 0;
   padding: 0;
   text-align: center;
-  background: radial-gradient(ellipse at 50% 45%, #edf5fa, #fff 72%);
+  background: radial-gradient(ellipse at 50% 45%, rgba(#cce5e7, 0.5), transparent 72%);
 
   img { display: block; width: 100%; height: auto; margin: 0; }
   figcaption { display: grid; gap: 0.25rem; width: 100%; margin: 0; color: #6e6e73; font-family: $sans-serif; font-size: 0.72rem; }
@@ -227,13 +228,14 @@ $profile-line: #cfd9de;
 }
 
 .profile-banner {
-  margin: 0 0 3rem;
-  padding: 1rem 0 2rem;
-  border-bottom: 1px solid #d2d2d7;
+  margin: 0 0 2rem;
+  padding: 5.7rem 0 1.5rem;
+  text-align: center;
+  border-bottom: 1px solid #d5e3e5;
 
-  .home-kicker { color: #6e6e73; font-size: 0.72rem !important; text-transform: none; letter-spacing: 0; }
+  .home-kicker { margin-top: 0; color: #526e75; font-size: 0.68rem !important; text-transform: none; letter-spacing: 0.02em; }
   h1 { margin: 0.8rem 0 1.3rem; color: #1d1d1f; font-size: clamp(2.5rem, 5.5vw, 4.7rem); font-weight: 700; letter-spacing: -0.055em; line-height: 1.05; }
-  .profile-banner__description { margin: 0; max-width: 40ch; color: #6e6e73; font-size: 1.2rem; line-height: 1.4; }
+  .profile-banner__description { margin: 0 auto; max-width: 40ch; color: #6e6e73; font-size: 1.2rem; line-height: 1.4; }
 }
 
 .profile-home .page__content > h2,
@@ -253,15 +255,15 @@ $profile-line: #cfd9de;
   .archive > p { max-width: 65ch; color: #6e6e73; }
   .archive > h3 { margin-top: 3rem; font-size: 1.5rem; letter-spacing: -0.03em; }
   .archive > .profile-banner + h2 { margin-top: 0; }
-  .btn { border-radius: 999px; background: #0071e3; font-size: 0.8rem; font-weight: 500; text-decoration: none; }
+  .btn { border-radius: 999px; background: #176873; font-size: 0.8rem; font-weight: 500; text-decoration: none; }
 }
 
 @media screen and (max-width: 767px) {
-  .home-hero { padding-top: 1rem; }
+  .home-hero { padding-top: 4.6rem; }
   .home-hero h1 { font-size: clamp(2rem, 8vw, 3.2rem); }
   .home-hero__summary { font-size: 1rem; }
   .home-map { width: 100%; max-width: 380px; margin-inline: auto; }
-  .profile-banner { padding-top: 0.5rem; margin-bottom: 2rem; }
+  .profile-banner { padding-top: 4.6rem; margin-bottom: 2rem; }
   .profile-banner h1 { font-size: clamp(2.2rem, 9vw, 3rem); }
 }
 
@@ -966,7 +968,7 @@ $profile-line: #cfd9de;
     border-radius: 0;
     h3 { max-width: 32ch; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.04em; }
     p { max-width: 65ch; color: #6e6e73; }
-    .profile-card__eyebrow { color: #0066cc; }
+    .profile-card__eyebrow { color: #176873; }
   }
   .research-framework { padding: 2rem 1.5rem; border-radius: 20px; background: #151d26; }
   .framework-step { padding: 0.5rem; border: 0; border-radius: 0; background: transparent; }
@@ -976,7 +978,7 @@ $profile-line: #cfd9de;
   .framework-arrow { color: #8dc7ed; }
   .question-grid { gap: 2rem; }
   .question-grid > div { padding: 1rem 0; border: 0; border-top: 1px solid #d2d2d7; background: none; }
-  .question-grid strong { color: #0066cc; }
+  .question-grid strong { color: #176873; }
   .question-grid h4 { font-size: 1.2rem; letter-spacing: -0.025em; }
   .research-project { padding: 2rem 0; margin: 0; border: 0; border-top: 1px solid #d2d2d7; background: none; border-radius: 0; align-items: center; }
   .research-project img { max-height: 340px; border-radius: 0; }
@@ -986,7 +988,7 @@ $profile-line: #cfd9de;
   .list__item--publication:hover { box-shadow: none; transform: none; }
   .archive__item-title { font-family: $sans-serif; font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -0.035em; }
   .archive__item-title a { color: #1d1d1f; text-decoration: none; }
-  .archive__item-title a:hover { color: #0066cc; }
+  .archive__item-title a:hover { color: #176873; }
   .publication-card__eyebrow { color: #6e6e73; letter-spacing: 0.02em; }
   .cv-document__actions { padding: 0 0 1.5rem; border: 0; background: none; border-radius: 0; align-items: start; }
   .cv-document__frame { border-radius: 0; }
@@ -997,6 +999,15 @@ $profile-line: #cfd9de;
 .profile-home {
   .focus-list { border-top: 0; gap: 1.5rem; }
   .focus-list article, .focus-list article + article { padding: 1.25rem 0; border: 0; border-top: 1px solid #d2d2d7; }
-  .focus-list article > span { color: #0066cc; }
+  .focus-list article > span { color: #176873; }
   .focus-list h3 { font-size: 1.25rem; letter-spacing: -0.025em; }
+}
+
+/* Deep-water accents keep the home page palette consistent. */
+.profile-home {
+  .home-hero h1, .home-research-story h2, .page__content > h2 { color: #173f50; }
+  .home-hero__button { background: #176873; }
+  .home-hero__button:hover { background: #104d58; }
+  .home-hero a:focus-visible { outline: 2px solid #176873; outline-offset: 5px; }
+  .education-item { border-color: #d5e3e5; }
 }

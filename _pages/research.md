@@ -5,128 +5,111 @@ permalink: /research/
 author_profile: true
 profile_page: true
 profile_story: true
-page_eyebrow: "Arctic hydrology · Analysis & attribution"
-page_description: "Understanding Alaska’s water-balance response to a warming climate."
 redirect_from: 
   - /research
 ---
 
 <nav class="research-chapters" aria-label="Research chapters">
-  <a href="#overview">Overview</a><a href="#data">The data</a><a href="#attribution">Attribution</a><a href="#projects">More projects</a>
+  <a href="#overview">Overview</a><a href="#question">The question</a><a href="#data">The data</a><a href="#attribution">Attribution</a><a href="#context">Earlier work</a>
 </nav>
 
 <section class="research-opening" id="overview">
-  <p class="story-eyebrow">Alaska · Arctic hydrology</p>
   <h1>Where does<br>Alaska’s water go?</h1>
-  <p class="story-lead">A changing climate. A changing water balance.<br>I study how much precipitation becomes runoff—and why that fraction changes.</p>
+  <p class="story-lead">A changing climate. A changing water balance.<br>I study how much precipitation becomes runoff, and why that fraction changes.</p>
   <figure class="water-landscape">
-    <img src="{{ '/images/water-balance-concept.svg' | relative_url }}" width="1000" height="460" alt="Conceptual landscape showing precipitation entering a basin, evaporation returning water to the atmosphere, runoff leaving the basin, and terrestrial water storage" fetchpriority="high">
-    <figcaption>Conceptual water-balance illustration. Not simulation output.</figcaption>
+    <img src="{{ '/images/water-cycle-warmer-climate.jpg' | relative_url }}" width="2400" height="1010" alt="Hand-drawn cross-section of a high-latitude basin in a warmer climate. Precipitation falls mostly as rain, with snow near the peaks. Snowmelt runs down the slope, a deep active layer carries subsurface flow above thawing permafrost, evapotranspiration rises, and runoff to the ocean is marked with a question mark." fetchpriority="high">
+    <figcaption>The water cycle of a high-latitude basin in a warmer climate.</figcaption>
   </figure>
 </section>
 
-<section class="ratio-story story-chapter">
-  <div class="ratio-story__symbol" aria-label="Runoff divided by precipitation"><span>R</span><span class="ratio-story__rule"></span><span>P</span></div>
-  <div>
+<section class="ratio-story story-chapter" id="question">
+  <header class="chapter-head">
     <p class="story-eyebrow">01 / The question</p>
-    <h2>One ratio.<br>A view of the water balance.</h2>
-    <p><strong>R/P is the fraction of precipitation that becomes runoff.</strong> I examine how it varies across Alaska’s climate regions, how it may change under mid-century warming, and which processes contribute to those changes.</p>
-    <details class="story-details">
-      <summary>About this research</summary>
-      <div><p><strong>Historical and projected changes in Alaska’s runoff-to-precipitation ratio.</strong> Research at the University at Buffalo’s A.C.T. Hydrology Lab, advised by <a href="https://arts-sciences.buffalo.edu/earth-sciences/faculty-staff/faculty/cheng-yifan.html">Dr. Yifan Cheng</a>.</p></div>
-    </details>
-  </div>
+    <h2>R/P: the share of precipitation<br>that goes to runoff.</h2>
+    <p>Climate change is altering runoff dynamics across Alaska, yet prior studies largely attributed runoff changes to individual drivers such as precipitation or temperature, leaving unresolved how these drivers jointly govern the efficiency of precipitation-to-runoff conversion.</p>
+  </header>
+  <figure class="ratio-definition" role="math" aria-label="R over P equals 1 minus the sum of ET and delta S, over P">
+    <p class="ratio-definition__eq"><span class="frac"><i>R</i><i>P</i></span><b>=</b><span>1</span><b>−</b><span class="frac"><i>ET + ΔS</i><i>P</i></span></p>
+    <figcaption>The runoff-to-precipitation ratio</figcaption>
+  </figure>
+  <ol class="ratio-questions">
+    <li><span aria-hidden="true">1</span><p>How does R/P vary across Alaska?</p></li>
+    <li><span aria-hidden="true">2</span><p>How is R/P projected to change by mid-century?</p></li>
+    <li><span aria-hidden="true">3</span><p>Which drivers control R/P change across regions?</p></li>
+  </ol>
 </section>
 
 <section class="data-story story-chapter" id="data">
-  <header>
-    <p class="story-eyebrow">02 / The data</p>
-    <h2>Regional questions.<br><span>High-resolution data.</span></h2>
-    <p>I analyze existing RASM simulation data to examine historical patterns and projected changes across Alaska.</p>
-  </header>
-  <div class="data-story__stage">
-    <div class="data-story__resolution"><strong>4<span> km</span></strong><p>Spatial resolution<br>of the RASM dataset</p></div>
-    <figure><img src="{{ '/images/alaska-study-region.svg' | relative_url }}" alt="Alaska study region" width="520" height="440" loading="lazy"><figcaption>Geographic context · Alaska</figcaption></figure>
+  <div class="data-story__lead">
+    <header class="chapter-head">
+      <p class="story-eyebrow">02 / The data</p>
+      <h2>High-resolution dataset.</h2>
+      <p>A six-member ensemble of 4-km Regional Arctic System Model (RASM) simulations, comprising two pseudo-global-warming and four dynamically downscaled scenarios, analyzed across 13 Alaskan climate regions.</p>
+    </header>
+    <img class="data-story__map" src="{{ '/images/alaska-study-region.svg' | relative_url }}" alt="Map of Alaska, the study region" width="520" height="440" loading="lazy">
   </div>
-  <div class="data-story__comparison">
-    <div><span>Historical patterns</span><h3>Understand the baseline.</h3><p>Examine how R/P varies across Alaska’s diverse climate regions.</p></div>
-    <div><span>Projected change</span><h3>Explore a warmer climate.</h3><p>Compare historical conditions with mid-century warming scenarios.</p></div>
+  <dl class="data-facts">
+    <div><dt>4<small> km</small></dt><dd>Spatial resolution of the RASM dataset</dd></div>
+    <div><dt>13</dt><dd>Alaskan climate regions</dd></div>
+    <div><dt>6</dt><dd>Ensemble members</dd></div>
+  </dl>
+  <div class="scenario-table-wrap">
+    <table class="scenario-table">
+      <caption>Reference period WY 1991–2021 · Mid-century WY 2035–2065</caption>
+      <thead><tr><th scope="col">Ensemble ID</th><th scope="col">Reference data</th><th scope="col">Future boundary conditions</th></tr></thead>
+      <tbody>
+        <tr class="scenario-table__group"><th colspan="3" scope="colgroup">PGW <span>pseudo-global warming</span></th></tr>
+        <tr><th scope="row">PGWm</th><td>ERA5 historical</td><td>ERA5 + ensemble-mean change of 25th–75th percentiles of SSP2-4.5 models</td></tr>
+        <tr><th scope="row">PGWh</th><td>ERA5 historical</td><td>ERA5 + ensemble-mean change of 75th–100th percentiles of SSP2-4.5 models</td></tr>
+        <tr class="scenario-table__group"><th colspan="3" scope="colgroup">DDD <span>direct dynamical downscaling of four CESM2 Large Ensemble (C2LE) members</span></th></tr>
+        <tr><th scope="row">C2LE2, C2LE4, C2LE7, C2LE9</th><td>C2LE reference</td><td>C2LE, SSP3-7.0</td></tr>
+      </tbody>
+    </table>
   </div>
   <details class="story-details" id="rasm-framework">
     <summary>Inside the RASM framework</summary>
     <div>
-      <p>The RASM configuration used to produce the dataset couples the <strong>WRF 3 atmosphere</strong> and <strong>CTSM land model</strong> through <strong>CPL 7</strong>. Sea-surface temperature and sea ice are prescribed from ERA5; streamflow is computed offline with MizuRoute.</p>
+      <p>RASM couples an atmosphere model and the <strong>CTSM land model</strong> at 4 km. Sea-surface temperature and sea ice are prescribed from ERA5; streamflow is routed offline with mizuRoute. Details are in <a href="https://doi.org/10.1029/2024jd041185">Cheng et al. (2025)</a> and <a href="https://doi.org/10.1175/bams-d-24-0131.1">Newman et al. (2026)</a>.</p>
       <figure class="rasm-framework-figure">
-        <a href="{{ '/images/rasm-framework.svg' | relative_url }}" aria-label="Open full-size RASM framework diagram"><img src="{{ '/images/rasm-framework.svg' | relative_url }}" alt="RASM framework: WRF 3 atmosphere and CTSM land exchange fluxes through CPL 7. Prescribed ERA5 sea-surface temperature and sea ice feed the coupler. CTSM supplies offline MizuRoute streamflow routing." width="900" height="760" loading="lazy"></a>
-        <figcaption>RASM model components and flux connections, redrawn from the supplied framework. <a href="{{ '/images/rasm-framework.svg' | relative_url }}">View SVG ↗</a> · <a href="{{ '/images/rasm-framework.png' | relative_url }}">Original diagram</a></figcaption>
+        <a href="{{ '/images/rasm-framework.svg' | relative_url }}" aria-label="Open full-size RASM framework diagram"><img src="{{ '/images/rasm-framework.svg' | relative_url }}" alt="RASM framework: the atmosphere and CTSM land models exchange fluxes through a coupler. Prescribed ERA5 sea-surface temperature and sea ice feed the coupler. CTSM supplies offline mizuRoute streamflow routing." width="900" height="760" loading="lazy"></a>
       </figure>
-      <p>This is the model framework behind the data. My work analyzes its outputs using the Budyko-based attribution framework described below.</p>
     </div>
-  </details>
-  <details class="story-details">
-    <summary>Dataset, scenarios &amp; analysis tools</summary>
-    <div><dl><dt>Dataset</dt><dd>4-km RASM coupled land–atmosphere simulation data.</dd><dt>Scenarios</dt><dd>Historical conditions, PGW and DDD scenarios.</dd><dt>My contribution</dt><dd>Geospatial analysis and water-energy balance attribution of R/P changes.</dd><dt>Tools</dt><dd>Python and a Budyko-based attribution framework.</dd></dl></div>
   </details>
 </section>
 
 <section class="attribution-story story-chapter" id="attribution">
-  <p class="story-eyebrow">03 / The explanation</p>
-  <h2>See the change.<br><span>Investigate the drivers.</span></h2>
-  <p class="story-lead">A change in runoff is the starting point. I use a Budyko-based water-energy balance framework to separate the contributions of four controlling factors.</p>
+  <header class="chapter-head">
+    <p class="story-eyebrow">03 / Climate impact assessment</p>
+    <h2>From the water balance<br><span>to the causes of change.</span></h2>
+    <p>We integrated the water balance equation, Budyko theory, and the Priestley-Taylor equation into a water-energy balance framework that decomposes changes in R/P into contributions from precipitation, potential evapotranspiration (PET), terrestrial water storage, and basin characteristics.</p>
+  </header>
   <div class="driver-spectrum">
-    <div><span aria-hidden="true">P</span><h3>Water supply</h3><p>Precipitation entering the system.</p></div>
-    <div><span aria-hidden="true">PET</span><h3>Evaporative demand</h3><p>The atmosphere’s potential demand for water.</p></div>
-    <div><span aria-hidden="true">ΔS</span><h3>Water storage</h3><p>Changes in terrestrial water storage.</p></div>
-    <div><span aria-hidden="true">n</span><h3>Basin characteristics</h3><p>Effective basin properties represented in the framework.</p></div>
+    <div><span aria-hidden="true">P</span><h3>Precipitation</h3><p>Water supply.</p></div>
+    <div><span aria-hidden="true">PET</span><h3>Potential evapotranspiration</h3><p>Evaporative demand.</p></div>
+    <div><span aria-hidden="true">ΔS</span><h3>Terrestrial water storage</h3><p>Storage change.</p></div>
+    <div><span aria-hidden="true">n</span><h3>Basin characteristics</h3><p>The Budyko parameter.</p></div>
   </div>
-  <details class="story-details">
-    <summary>How the attribution fits together</summary>
-    <div><p>The analysis uses a Budyko-based framework to attribute changes in R/P to precipitation supply, evaporative demand, terrestrial water storage, and effective basin characteristics. These contributions provide a framework-based interpretation of the regional hydrologic response.</p></div>
-  </details>
+  <a class="preprint-note" href="https://doi.org/10.22541/essoar.15013151/v1">
+    <span class="preprint-note__tag">Read the preprint <span aria-hidden="true">↗</span></span>
+    <span class="preprint-note__title">A Water-Energy Balance Attribution Framework for Runoff-to-Precipitation Ratio Changes across Alaska under Climate Change</span>
+    <span class="preprint-note__meta"><strong>Wang, J.</strong>, Newman, A., Musselman, K., Blaskey, D., &amp; Cheng, Y. (2026). <em>ESS Open Archive</em>. https://doi.org/10.22541/essoar.15013151/v1</span>
+  </a>
 </section>
 
-<section class="projects-story story-chapter" id="projects">
-  <header><p class="story-eyebrow">04 / Related experience</p><h2>Different landscapes.<br>Connected questions.</h2><p>Previous projects explore sea ice, coastal ecosystems, and river runoff.</p></header>
-<div class="research-project">
-  <a href="/images/Poster_Junhao.png" aria-label="Open full-size sea-ice research poster"><img src="/images/Poster_Junhao.png" alt="Research poster about sea-ice season and ecosystem response" width="4992" height="3840" loading="lazy"></a>
-  <div class="research-project__content">
-    <p class="profile-card__eyebrow">MITACS Globalink Research Internship · 2024</p>
-    <h3>Climate impacts on sea-ice season and ecosystem response</h3>
-    <p class="research-project__supervisor"><strong>Supervisor:</strong> Prof. Paul Myers, University of Alberta</p>
-    <details class="story-details"><summary>Explore the methods</summary><div>    <ul>
-      <li>Analyzed changes in sea-ice concentration, thickness, and spatial structure in Baffin Bay, the Labrador Sea, and Hudson Bay.</li>
-      <li>Evaluated ice-free-season changes through breakup and freeze-up timing.</li>
-      <li>Examined relationships between sea-ice change and biogeochemical patterns.</li>
-    </ul></div></details>
-  </div>
-</div>
-
-<div class="research-project">
-  <a href="/images/coast.png" aria-label="Open full-size coastal analysis figure"><img src="/images/coast.png" alt="Maps of coastal land-use and habitat-quality analysis" width="2757" height="2524" loading="lazy"></a>
-  <div class="research-project__content">
-    <p class="profile-card__eyebrow">NUIST · 2023–2024</p>
-    <h3>Land-use change and habitat quality in China’s coastal zone</h3>
-    <p class="research-project__supervisor"><strong>Supervisor:</strong> Prof. Chengyi Zhao</p>
-    <details class="story-details"><summary>Explore the methods</summary><div>    <ul>
-      <li>Coupled PLUS and InVEST to project land-use patterns and assess habitat quality from 2020 to 2060 under three SSP scenarios.</li>
-      <li>Evaluated drivers of habitat-quality change and the contribution of land-cover transitions to ecosystem degradation.</li>
-    </ul></div></details>
-  </div>
-</div>
-
-<div class="research-project">
-  <a href="/images/cuntan.png" aria-label="Open full-size Yangtze runoff figure"><img src="/images/cuntan.png" alt="Runoff analysis for the upper Yangtze River basin" width="2266" height="1418" loading="lazy"></a>
-  <div class="research-project__content">
-    <p class="profile-card__eyebrow">NUIST · 2022–2024</p>
-    <h3>Anthropogenic climate-change impacts on upper Yangtze runoff</h3>
-    <p class="research-project__supervisor"><strong>Supervisor:</strong> Prof. Buda Su</p>
-    <details class="story-details"><summary>Explore the methods</summary><div>    <ul>
-      <li>Developed a random-forest model using temperature and precipitation to estimate runoff under different forcing scenarios.</li>
-      <li>Compared anthropogenic-plus-natural and natural-only forcing to assess changes in annual, monthly, and extreme discharge.</li>
-    </ul></div></details>
-  </div>
-</div>
-
+<section class="prior-work story-chapter" id="context">
+  <header class="chapter-head">
+    <p class="story-eyebrow">04 / The foundation</p>
+    <h2>Built on earlier work.</h2>
+    <p>Earlier studies by my advisor and collaborators.</p>
+  </header>
+  <ul class="prior-work__list">
+    <li><a href="https://doi.org/10.1029/2022wr032204"><span>2023</span><strong>Moving Land Models Toward More Actionable Science: A Novel Application of the Community Terrestrial Systems Model Across Alaska and the Yukon River Basin</strong><small>Cheng et al., <em>Water Resources Research</em></small></a></li>
+    <li><a href="https://doi.org/10.1088/1748-9326/acb661"><span>2023</span><strong>Increasing Alaskan river discharge during the cold season is driven by recent warming</strong><small>Blaskey et al., <em>Environmental Research Letters</em></small></a></li>
+    <li><a href="https://doi.org/10.1029/2023wr036217"><span>2024</span><strong>A High-Resolution, Daily Hindcast (1990–2021) of Alaskan River Discharge and Temperature From Coupled and Optimized Physical Models</strong><small>Blaskey et al., <em>Water Resources Research</em></small></a></li>
+    <li><a href="https://doi.org/10.1029/2024jd041185"><span>2025</span><strong>Coupled High-Resolution Land-Atmosphere Modeling for Hydroclimate and Terrestrial Hydrology in Alaska and the Yukon River Basin (1990–2021)</strong><small>Cheng et al., <em>Journal of Geophysical Research: Atmospheres</em></small></a></li>
+    <li><a href="https://doi.org/10.1175/jhm-d-24-0121.1"><span>2025</span><strong>Alaskan Hydrology in Transition: Changing Precipitation and Evapotranspiration Patterns Are Projected to Reshape Seasonal Streamflow and Water Temperature by Midcentury (2035–64)</strong><small>Blaskey et al., <em>Journal of Hydrometeorology</em></small></a></li>
+    <li><a href="https://doi.org/10.1175/bams-d-24-0131.1"><span>2026</span><strong>Long-Term Regional Hydroclimate Modeling for Communities and Decision-Makers across Alaska and Northwestern Canada</strong><small>Newman et al., <em>Bulletin of the American Meteorological Society</em></small></a></li>
+  </ul>
 </section>
 
 <footer class="research-next"><p>Continue exploring</p><a href="{{ '/publications/' | relative_url }}">Read the publications <span aria-hidden="true">→</span></a><a href="{{ '/cv/' | relative_url }}">View my CV <span aria-hidden="true">→</span></a></footer>
